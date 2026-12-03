@@ -11,8 +11,8 @@
 
 ## FoS analysis
 
-1. Read the archived static save file from `Models/Dam_<i>/9lc_watermech_t.sav`.
+1. Read the archived static save file from `Models/Dam_<i>/watermech_t.sav`.
 2. Copy FoS template and save file to the FLAC working directory.
 3. Start FLAC.
-4. Wait until `9lc_fos.sav` appears.
+4. Wait until `fos.sav` appears.
 5. Archive FoS outputs back into `Models/Dam_<i>`.

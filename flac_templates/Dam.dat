@@ -357,7 +357,7 @@ history 999 unbalanced
 solve elastic
 save initial.sav
 
-;Branch 3:9lc_layer1.sav
+;Branch 3:layer1.sav
 ;-------layer1-------
 m m group ushell1
 prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
@@ -388,9 +388,9 @@ prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
  tension t_shell por p_shell perm pe_shell group dshell1
 ini sat 0.0 i 1 273 j 30 103
 solve
-save 9lc_layer1.sav
+save layer1.sav
 
-;Branch 4:9lc_layer2.sav
+;Branch 4:layer2.sav
 ;-------layer2-------
 m m group ushell2
 prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
@@ -421,9 +421,9 @@ prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
  tension t_shell por p_shell perm pe_shell group dshell2
 ini sat 0.0 i 1 273 j 30 103
 solve
-save 9lc_layer2.sav
+save layer2.sav
 
-;Branch 5:9lc_layer3.sav
+;Branch 5:layer3.sav
 ;-------layer3-------
 m m group ushell3
 prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
@@ -450,9 +450,9 @@ prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
  tension t_shell por p_shell perm pe_shell group dshell3
 ini sat 0.0 i 1 273 j 30 103
 solve
-save 9lc_layer3.sav
+save layer3.sav
 
-;Branch 6:9lc_layer4.sav
+;Branch 6:layer4.sav
 ;-------layer4-------
 m m group ushell4
 prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
@@ -479,9 +479,9 @@ prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
  tension t_shell por p_shell perm pe_shell group dshell4
 ini sat 0.0 i 1 273 j 30 103
 solve
-save 9lc_layer4.sav
+save layer4.sav
 
-;Branch 7:9lc_layer5.sav
+;Branch 7:layer5.sav
 ;-------layer5-------
 m m group ushell5
 prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
@@ -508,9 +508,9 @@ prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
  tension t_shell por p_shell perm pe_shell group dshell5
 ini sat 0.0 i 1 273 j 30 103
 solve
-save 9lc_layer5.sav
+save layer5.sav
 
-;Branch 8:9lc_layer6.sav
+;Branch 8:layer6.sav
 ;-------layer6-------
 m m group ushell6
 prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
@@ -537,9 +537,9 @@ prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
  tension t_shell por p_shell perm pe_shell group dshell6
 ini sat 0.0 i 1 273 j 30 103
 solve
-save 9lc_layer6.sav
+save layer6.sav
 
-;Branch 9:9lc_layer7.sav
+;Branch 9:layer7.sav
 ;-------layer7-------
 m m group ushell7
 prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
@@ -566,9 +566,9 @@ prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
  tension t_shell por p_shell perm pe_shell group dshell7
 ini sat 0.0 i 1 273 j 30 103
 solve
-save 9lc_layer7.sav
+save layer7.sav
 
-;Branch 10:9lc_layer8.sav
+;Branch 10:layer8.sav
 ;-------layer8-------
 m m group ushell8
 prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
@@ -595,9 +595,9 @@ prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
  tension t_shell por p_shell perm pe_shell group dshell8
 ini sat 0.0 i 1 273 j 30 103
 solve
-save 9lc_layer8.sav
+save layer8.sav
 
-;Branch 11:9lc_layer9.sav
+;Branch 11:layer9.sav
 ;-------layer9-------
 m m group ushell9
 prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
@@ -624,9 +624,9 @@ prop d d_shell b b_shell s s_shell c c_shell f f_shell dilation di_shell &
  tension t_shell por p_shell perm pe_shell group dshell9
 ini sat 0.0 i 1 273 j 30 103
 solve
-save 9lc_layer9.sav
+save layer9.sav
 
-;Branch 12:9lc_impound.sav
+;Branch 12:impound.sav
 ;-------impoundment-------
 apply pp 1136827.44 var 0.0 -1136827.44 from 1,1 to 111,95
 apply pp 0.0 from 207,44 to 273,29
@@ -636,10 +636,10 @@ water bulk=2e4
 set fastwb=on
 set step 100000000
 solve
-save 9lc_impound.sav
+save impound.sav
 
-restore '9lc_impound.sav'
-;Branch 0:9lc_watermech.sav
+restore 'impound.sav'
+;Branch 0:watermech.sav
 ;-------watermech-------
 apply pressure 646477.44 var 0.0 -646477.44 from 1,29 to 111,95
 apply pressure 0.0 from 207,44 to 273,29
@@ -650,11 +650,11 @@ water bulk=0.0
 hist reset
 hist unbal
 solve
-save 9lc_watermech.sav
+save watermech.sav
 
 ;-------watermech_dis_total-------
-restore '9lc_impound.sav'
-;Branch 0:9lc_watermech_t.sav
+restore 'impound.sav'
+;Branch 0:watermech_t.sav
 apply pressure 646477.44 var 0.0 -646477.44 from 1,29 to 111,95
 apply pressure 0.0 from 207,44 to 273,29
 ;ini ydis = 0.0 xdis = 0.0 xvel = 0.0 yvel = 0.0
@@ -664,14 +664,14 @@ water bulk=0.0
 hist reset
 hist unbal
 solve
-save 9lc_watermech_t.sav
+save watermech_t.sav
 
-;Branch 1:9lc_getting_static_outputs.sav
+;Branch 1:getting_static_outputs.sav
 ;--------getting_static_outputs----------
 call getting_static_outputs.fis
-save 9lc_getting_static_outputs.sav
+save getting_static_outputs.sav
 
-;Branch 2:9lc_dynamic.sav
+;Branch 2:dynamic.sav
 ; -------dynamic-------
 water bulk 2e7
 set dyn=on
@@ -735,11 +735,11 @@ apply ffield
 apply sxy Sxy_bedrock hist table 104 from 1,1 to 273,1
 apply xquiet yquiet from 1,1 to 273,1
 solve dytime 55.045
-save 9lc_dynamic.sav
+save dynamic.sav
 
-;Branch 3:9lc_fos.sav
+;Branch 3:fos.sav
 ;-------fos----------
 ;solve fos no_restore
-save 9lc_fos.sav
+save fos.sav
 
 

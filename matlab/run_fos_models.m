@@ -5,7 +5,7 @@ function run_fos_models(varargin)
 %   run_fos_models('ProjectRoot','D:\Flac_project', 'RunIndices', 1:10)
 %
 % Each run expects the static-result folder Models\Dam_<i> to contain the save
-% file specified by cfg.FoSInputSaveFile, usually 9lc_watermech_t.sav.
+% file specified by cfg.FoSInputSaveFile, usually watermech_t.sav.
 
 cfg = configureDamFlacRunner(varargin{:});
 ensureFolder(cfg.ModelsDir);

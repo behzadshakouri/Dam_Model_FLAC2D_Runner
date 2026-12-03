@@ -62,8 +62,8 @@ cfg.RequiredTemplateFiles = {
     };
 
 cfg.StaticDoneFile = 'watermech_t_sxx,syy.dat';
-cfg.FoSDoneFile = '9lc_fos.sav';
-cfg.FoSInputSaveFile = '9lc_watermech_t.sav';
+cfg.FoSDoneFile = 'fos.sav';
+cfg.FoSInputSaveFile = 'watermech_t.sav';
 
 cfg.StaticFilesToArchive = {
     [cfg.ModelPrefix '.dat']
@@ -83,19 +83,19 @@ cfg.StaticFilesToArchive = {
     'excpp.fis'
     'grid.sav'
     'initial.sav'
-    '9lc_layer1.sav'
-    '9lc_layer2.sav'
-    '9lc_layer3.sav'
-    '9lc_layer4.sav'
-    '9lc_layer5.sav'
-    '9lc_layer6.sav'
-    '9lc_layer7.sav'
-    '9lc_layer8.sav'
-    '9lc_layer9.sav'
-    '9lc_impound.sav'
-    '9lc_watermech.sav'
-    '9lc_watermech_t.sav'
-    '9lc_getting_static_outputs.sav'
+    'layer1.sav'
+    'layer2.sav'
+    'layer3.sav'
+    'layer4.sav'
+    'layer5.sav'
+    'layer6.sav'
+    'layer7.sav'
+    'layer8.sav'
+    'layer9.sav'
+    'impound.sav'
+    'watermech.sav'
+    'watermech_t.sav'
+    'getting_static_outputs.sav'
     'gp_i,j.dat'
     'watermech_xdisp,ydisp.dat'
     'zones_k,l.dat'
