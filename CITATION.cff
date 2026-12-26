@@ -101,6 +101,23 @@ references:
     end: 90
     doi: "10.22059/jwim.2023.360452.1084"
 
+  - type: article
+    authors:
+      - family-names: "Shakouri"
+        given-names: "Behzad"
+      - family-names: "Mohammadi"
+        given-names: "Mirali"
+      - family-names: "Hariri-Ardebili"
+        given-names: "Mohammad Amin"
+      - family-names: "Safari"
+        given-names: "Mir Jafar Sadegh"
+    title: "Multi-Output Learning for Seismic Response Evolution of Earth Dams Across Four Geometric Scales Under Intensifying Artificial Acceleration"
+    journal: "Infrastructures"
+    year: 2027
+    volume: 12
+    issue: 1
+    pages: 5
+    doi: "10.3390/infrastructures0004731595"
   - type: software
     authors:
       - family-names: "Shakouri"

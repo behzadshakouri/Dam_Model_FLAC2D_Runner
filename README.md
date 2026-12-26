@@ -179,11 +179,14 @@ Shakouri, B., Mohammadi, M., Safari, M. J. S., & Hariri-Ardebili, M. A. (2022). 
 
 Shakouri, B., Mohammadi, M., & Safari, M. J. S. (2024). Sensitivity analysis for uncertainty quantification in earth dams modeling (Case study: Maku dam). Water and Irrigation Management, 14(1), 75–90. https://doi.org/10.22059/jwim.2023.360452.1084
 
-### Google Scholar records
+The separate paper-specific Task 4 analysis uses the general runner alongside the
+reproducibility workflow in `EarthDam-FLAC2D-SoftComputing`:
 
-- [A collaborative numerical simulation-soft computing approach for earth dams first impoundment modeling](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0lTtuMoAAAAJ&citation_for_view=0lTtuMoAAAAJ:qxL8FJ1GzNcC)
-- [First Impoundment Response Analysis of an Earth Dam using Coupled Numerical-Soft Computing technique](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0lTtuMoAAAAJ&citation_for_view=0lTtuMoAAAAJ:_kc_bZDykSQC)
-- [Sensitivity analysis for uncertainty quantification in earth dams modeling (Case study: Maku dam)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0lTtuMoAAAAJ&citation_for_view=0lTtuMoAAAAJ:mVmsd5A6BfQC)
+Shakouri, B., Mohammadi, M., Hariri-Ardebili, M. A., & Safari, M. J. S.
+(2027). Multi-output learning for seismic response evolution of earth dams
+across four geometric scales under intensifying artificial acceleration.
+*Infrastructures, 12*(1), 5.
+https://doi.org/10.3390/infrastructures0004731595
 
 ### Related reproducibility software
 
@@ -196,12 +199,3 @@ Shakouri, B. (2026). *EarthDam-FLAC2D-SoftComputing* (Version 1.0.0) [Computer s
 ## License
 
 This project is distributed under the MIT License unless otherwise specified.
-
----
-
-## Author
-
-Behzad Shakouri  
-Postdoctoral Research Associate  
-Department of Civil & Environmental Engineering  
-The Catholic University of America
