@@ -2,7 +2,7 @@ function run_static_models(varargin)
 %RUN_STATIC_MODELS Run static FLAC2D dam realizations from MATLAB.
 %
 % Example:
-%   run_static_models('ProjectRoot','D:\Flac_project', 'RunIndices', 1:10)
+%   run_static_models('ProjectRoot','<project-root>', 'RunIndices', 1:10)
 %
 % The FLAC data template must contain the token RV_PLACEHOLDER.fis. For each
 % realization, the runner replaces this token with RVs<i>.fis.

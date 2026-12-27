@@ -3,7 +3,7 @@
 % project-specific Dam.prj, flac.ini, RVs.xlsx, and RVs*.fis files.
 
 repoRoot = fileparts(fileparts(mfilename('fullpath')));
-projectRoot = 'D:\Flac_project';
+projectRoot = fullfile('path','to','project');
 
 mkdir(projectRoot);
 mkdir(fullfile(projectRoot, 'Samples'));

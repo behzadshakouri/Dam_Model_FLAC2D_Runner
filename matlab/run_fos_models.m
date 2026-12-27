@@ -2,7 +2,7 @@ function run_fos_models(varargin)
 %RUN_FOS_MODELS Run factor-of-safety FLAC2D dam analyses from static saves.
 %
 % Example:
-%   run_fos_models('ProjectRoot','D:\Flac_project', 'RunIndices', 1:10)
+%   run_fos_models('ProjectRoot','<project-root>', 'RunIndices', 1:10)
 %
 % Each run expects the static-result folder Models\Dam_<i> to contain the save
 % file specified by cfg.FoSInputSaveFile, usually watermech_t.sav.

@@ -15,6 +15,8 @@ This repository provides a reusable workflow for running large batches of FLAC2D
 - Generic FLAC2D project structure
 - Static simulation workflow
 - Factor-of-Safety (FoS) workflow
+- Dynamic seismic workflow for fixed acceleration records, per-run motions,
+  and geometric-scale batches (see [dynamic workflow](docs/DYNAMIC_WORKFLOW.md))
 - Automated result archiving
 - FISH utility integration
 - Reusable folder structure
@@ -30,6 +32,7 @@ dam_model_flac2d_runner/
 ├── matlab/
 │   ├── run_static_models.m
 │   ├── run_fos_models.m
+│   ├── run_dynamic_models.m
 │   └── utils/
 │       └── fileRename.m
 │
@@ -69,7 +72,7 @@ dam_model_flac2d_runner/
 
 ### Tested With
 
-- MATLAB R2021+
+- MATLAB R2020a (dynamic staging test)
 - FLAC 8.1
 
 ---
@@ -79,13 +82,13 @@ dam_model_flac2d_runner/
 The framework uses a generic project root:
 
 ```text
-D:\Flac_project
+<project-root>
 ```
 
 Example directory structure:
 
 ```text
-D:\Flac_project\
+<project-root>\
 │
 ├── Samples\
 ├── RVs_fis\
@@ -94,7 +97,8 @@ D:\Flac_project\
 └── Templates\
 ```
 
-Update paths in the MATLAB runner scripts as needed.
+Pass your project paths through the runner configuration. The dynamic examples
+use placeholder paths and start in dry-run mode.
 
 ---
 

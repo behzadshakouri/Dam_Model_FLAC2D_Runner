@@ -1,0 +1,9 @@
+# Local projects, run outputs, and large input collections
+/Models/
+/Logs/
+/Motions/
+/TimeSteps/
+/Pressure/
+/RVs_fis/
+*.asv
+*.log

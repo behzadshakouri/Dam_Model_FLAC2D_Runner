@@ -4,19 +4,19 @@ function cfg = configureDamFlacRunner(varargin)
 % The defaults intentionally avoid user-specific paths. Edit the values below
 % or override them with name-value pairs, for example:
 %
-%   cfg = configureDamFlacRunner('ProjectRoot','D:\Flac_project');
+%   cfg = configureDamFlacRunner('ProjectRoot','<project-root>');
 %
 % Expected project folder layout:
-%   D:\Flac_project\Samples\RVs.xlsx
-%   D:\Flac_project\RVs_fis\RVs1.fis, RVs2.fis, ...
-%   D:\Flac_project\Templates\Dam.dat, Dam_FoS.dat, Dam.prj, flac.ini, ...
-%   D:\Flac_project\Models\Dam_1, Dam_2, ...
+%   <project-root>\Samples\RVs.xlsx
+%   <project-root>\RVs_fis\RVs1.fis, RVs2.fis, ...
+%   <project-root>\Templates\Dam.dat, Dam_FoS.dat, Dam.prj, flac.ini, ...
+%   <project-root>\Models\Dam_1, Dam_2, ...
 
 p = inputParser;
 p.FunctionName = mfilename;
 
-addParameter(p, 'ProjectRoot', 'D:\Flac_project', @(x)ischar(x)||isstring(x));
-addParameter(p, 'FlacBase', 'C:\Program Files\Itasca\FLAC810\exe64', @(x)ischar(x)||isstring(x));
+addParameter(p, 'ProjectRoot', '', @(x)ischar(x)||isstring(x));
+addParameter(p, 'FlacBase', '', @(x)ischar(x)||isstring(x));
 addParameter(p, 'FlacExecutable', 'FLAC810_64.exe', @(x)ischar(x)||isstring(x));
 addParameter(p, 'ModelPrefix', 'Dam', @(x)ischar(x)||isstring(x));
 addParameter(p, 'RunIndices', [], @(x)isnumeric(x));
